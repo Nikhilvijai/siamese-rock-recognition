@@ -79,25 +79,6 @@ The dataset used for development is small. Augmentation increases training varia
 
 Do not upload images unless you own them or have permission to redistribute them. If the dataset cannot be shared, document how users can arrange their own dataset locally.
 
-## Repository structure
-
-```text
-siamese-rock-recognition/
-├── README.md
-├── requirements.txt
-├── notebooks/
-│   └── siamese_local.ipynb
-├── simulation/
-│   └── simulate.py
-├── models/
-│   └── README.md
-├── results/
-│   └── screenshots/
-└── .gitignore
-```
-
-The paths above are a suggested GitHub layout. Place the supplied notebook and corrected simulation script in the corresponding folders, or adjust the commands below to match your actual layout.
-
 ## Installation
 
 Python 3.10 or 3.11 is a sensible starting point. Install a PyTorch build appropriate for your operating system and hardware.
