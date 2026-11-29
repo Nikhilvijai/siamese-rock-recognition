@@ -1,0 +1,16 @@
+# Core deep-learning dependencies
+# Install a matching PyTorch + TorchVision build for your OS/GPU first:
+# https://pytorch.org/get-started/locally/
+torch>=2.1
+torchvision>=0.16
+
+# Image processing and simulation
+opencv-python>=4.8
+Pillow>=10.0
+numpy>=1.24
+
+# Notebook training progress bar
+tqdm>=4.66
+
+# Optional: only needed if you add plots in your notebook
+matplotlib>=3.7
