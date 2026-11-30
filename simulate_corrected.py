@@ -2,8 +2,6 @@
 Siamese MobileNetV3 Small camera/video simulation.
 
 IMPORTANT:
-- The model definition and preprocessing below match siamese_local.ipynb.
-- Default checkpoint: siamese_model1.pth (the notebook's SAVE_PATH).
 - This is a vision/state-machine prototype. ORBIT only captures frames;
   it does NOT command a drone to move. DOCK only reports marker detection;
   it does NOT issue a landing command.
@@ -37,7 +35,7 @@ from torchvision import transforms
 
 
 # ---------------------------------------------------------------------
-# MODEL: kept consistent with siamese_local.ipynb
+# Model: kept consistent with siamese_local.ipynb
 # ---------------------------------------------------------------------
 class SiameseMobileNetV3(nn.Module):
     def __init__(self):
@@ -303,7 +301,7 @@ def main():
                 with torch.inference_mode():
                     frame_embedding = model.forward_once(input_tensor)
 
-                    # SEARCH: compare against all rock references and select
+                    # Search: compare against all rock references and select
                     # the nearest candidate. A match is accepted only if the
                     # nearest distance is below the configured threshold.
                     if state == "SEARCH":
